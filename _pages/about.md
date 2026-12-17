@@ -27,6 +27,7 @@ Research Interests: My research centers on advancing Neural Decoding through the
 
 
 # 🔥 News
+- *2026.12* :&nbsp;🎉🎉 One paper is accepted by ICLR 2027!
 - *2026.04* :&nbsp;🎉🎉 One paper is accepted by CogSci 2026!
 - *2026.01* :&nbsp;🎉🎉 One paper is accepted by ICASSP 2026!
 - *2025.06* :&nbsp;🎉🎉 Excellent Undergraduate Thesis Award in Southeast University!
