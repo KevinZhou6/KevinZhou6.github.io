@@ -38,7 +38,7 @@ Research Interests: My research centers on advancing Neural Decoding through the
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge">Under Review</div>
+      <div class="badge">ICLR 2027</div>
       <img src='images/EntiNeuro.png' alt="EntiNeuro" width="100%">
     </div>
   </div>
@@ -47,7 +47,7 @@ Research Interests: My research centers on advancing Neural Decoding through the
 
 [EntiNeuro: Multi-Entity Visual Decoding and Video Reconstruction from EEG Signals](https://kevinzhou6.github.io/)
 
-**Tian-Yi Zhou**\*, Zhuo-Xuan Du\* Zhenghao Xiao, Xuan-Hao Liu, Bao-Liang Lu, Wei-Long Zheng†
+**Tian-Yi Zhou**\*, Zhuo-Xuan Du\* Zhenghao Xiao\*, Xuan-Hao Liu, Bao-Liang Lu, Wei-Long Zheng†
 
 
 
