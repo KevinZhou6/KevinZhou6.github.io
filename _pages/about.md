@@ -27,9 +27,9 @@ Research Interests: My research centers on advancing Neural Decoding through the
 
 
 # 🔥 News
-- *2026.12* :&nbsp;🎉🎉 One paper is accepted by ICLR 2027!
-- *2026.04* :&nbsp;🎉🎉 One paper is accepted by CogSci 2026!
-- *2026.01* :&nbsp;🎉🎉 One paper is accepted by ICASSP 2026!
+- *2026.12*:&nbsp; 🎉 🎉 Our paper *EntiNeuro* on multi-entity visual decoding from EEG has been accepted by ICLR 2027.
+- *2026.04*:&nbsp; 🎉 🎉 Our paper *M-STAR* on multi-granularity EEG decoding has been accepted by CogSci 2026.
+- *2026.01*:&nbsp; 🎉 🎉 Our paper *MindCine* on multimodal EEG-to-video reconstruction has been accepted by ICASSP 2026.
 - *2025.06* :&nbsp;🎉🎉 Excellent Undergraduate Thesis Award in Southeast University!
 - *2024.04*: &nbsp;🎉🎉 One paper is accepted by IEEE SMC24 for oral presentation!
 - *2022.12*: &nbsp;🎉🎉 I win the National Scholarship (1%)!
