@@ -34,7 +34,12 @@ Research Interests: My research centers on advancing Neural Decoding through the
 - *2024.04*: &nbsp;🎉🎉 One paper is accepted by IEEE SMC24 for oral presentation!
 - *2022.12*: &nbsp;🎉🎉 I win the National Scholarship (1%)!
   
-# 📝 Publications 
+<h1 id="-publications">📝 Publications as Project Lead</h1>
+
+<p style="display: flex; flex-wrap: wrap; gap: 0.2em 1.4em; font-size: 0.88em; color: #526071;">
+  <span>* Equal contribution</span>
+  <span>† Corresponding author</span>
+</p>
 
 <div class='paper-box'>
   <div class='paper-box-image'>
