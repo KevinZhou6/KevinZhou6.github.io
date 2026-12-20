@@ -157,3 +157,50 @@ h1:before, .anchor:before {
         }
     }
 }
+
+/* EntiNeuro project video */
+html:has(#entineuro-player[open]) { overflow: hidden; }
+#entineuro-player:not([open]) { display: none; }
+#entineuro-player {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    width: 94vw;
+    max-width: 1080px;
+    border: none;
+    border-radius: 16px;
+    background: #101817;
+    color: white;
+    box-shadow: 0 20px 70px rgba(3, 9, 9, .35);
+}
+@media (max-height: 797px) {
+    #entineuro-player { max-width: calc(150dvh - 116px); }
+}
+#entineuro-player::backdrop { background: rgba(5, 20, 19, .82); backdrop-filter: blur(7px); }
+#entineuro-player video { display: block; width: 100%; aspect-ratio: 16 / 9; }
+#entineuro-player .player-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 12px 8px 19px;
+    font-size: 16px;
+    line-height: 1.25;
+}
+#entineuro-player .player-heading span { color: #bce3db; font-weight: 400; }
+#entineuro-player button {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    color: white;
+    background: rgba(255, 255, 255, .11);
+    cursor: pointer;
+}
+#entineuro-player button:hover { background: rgba(255, 255, 255, .22); }
+#entineuro-player button:focus-visible { outline: 2px solid #bce3db; outline-offset: 2px; }

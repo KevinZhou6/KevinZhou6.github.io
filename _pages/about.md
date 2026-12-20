@@ -55,7 +55,7 @@ Research Interests: My research centers on advancing Neural Decoding through the
 
 **Tian-Yi Zhou**\*, Zhuo-Xuan Du\*, Zhenghao Xiao\*, Xuan-Hao Liu, Bao-Liang Lu, Wei-Long Zheng†
 
-[[Project Page](https://kevinzhou6.github.io/EntiNeuro/)]
+<p>[<a href="https://kevinzhou6.github.io/EntiNeuro/">Project Page</a>] [<a href="https://kevinzhou6.github.io/EntiNeuro/assets/site/overview.mp4" id="entineuro-video-link" aria-haspopup="dialog" aria-controls="entineuro-player" aria-label="Video: EntiNeuro project overview, 36 seconds">Video</a>]</p>
 
   </div>
 </div>

@@ -1,0 +1,35 @@
+<dialog id="entineuro-player" aria-labelledby="entineuro-player-title">
+  <div class="player-heading">
+    <strong id="entineuro-player-title">EntiNeuro <span>· Project Overview</span></strong>
+    <button type="button" aria-label="Close video" autofocus>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5" /></svg>
+    </button>
+  </div>
+  <video controls playsinline preload="none" aria-label="EntiNeuro project overview, 36 seconds, silent"></video>
+</dialog>
+<script>
+(() => {
+  const link = document.getElementById('entineuro-video-link');
+  const player = document.getElementById('entineuro-player');
+  if (!link || !player.showModal) return;
+  const video = player.querySelector('video');
+  link.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    player.showModal();
+    if (!video.src) video.src = link.href;
+    video.currentTime = 0;
+    video.play().catch(() => {
+      // Native controls are available when a browser requires a second tap.
+    });
+  });
+  player.querySelector('button').addEventListener('click', () => player.close());
+  player.addEventListener('click', (event) => {
+    if (event.target === player) player.close();
+  });
+  player.addEventListener('close', () => {
+    video.pause();
+    link.focus({ preventScroll: true });
+  });
+})();
+</script>
