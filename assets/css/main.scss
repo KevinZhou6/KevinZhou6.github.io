@@ -166,6 +166,7 @@ h1:before, .anchor:before {
 .sidebar .author__urls > li > div {
     font-family: Georgia, 'Times New Roman', serif;
 }
+.collab-strip b,
 .paper-box .badge {
     font: bold 12px/1.25 Georgia, 'Times New Roman', serif;
 }
@@ -175,19 +176,25 @@ h1:before, .anchor:before {
     letter-spacing: -.012em;
     text-wrap: balance;
 }
-.paper-box .paper-box-text p:nth-child(2) {
+.paper-box .paper-box-text p:nth-child(2),
+.paper-box .paper-box-text p:nth-child(3) {
     margin-top: 8px;
-    font: 14px/1.43 Georgia, 'Times New Roman', serif;
+}
+.collab-card .collab-authors,
+.paper-box .paper-box-text p:nth-child(2) {
+    font: 13px/1.43 Georgia, 'Times New Roman', serif;
     text-wrap: pretty;
 }
 .paper-box .paper-box-text strong { white-space: nowrap; }
+.collab-links a,
+.collab-links button,
 .paper-box .paper-box-text p:nth-child(3) {
-    margin-top: 8px;
     font: 600 13px/1.4 'Segoe UI', Arial, sans-serif;
 }
 @media (min-width: 768px) and (max-width: 1279px), (max-width: 660px) {
     .collab-card h3,
     .paper-box .paper-box-text p:first-child { font-size: 15px; }
+    .collab-strip b,
     .paper-box .badge { font-size: 11px; }
 }
 
