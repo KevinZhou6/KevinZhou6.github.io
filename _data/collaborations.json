@@ -1,0 +1,34 @@
+[
+  {
+    "name": "MindCross",
+    "title": "MindCross: Fast New Subject Adaptation with Limited Data for Cross-subject Video Reconstruction from Brain Signals",
+    "signal": "EEG + fMRI",
+    "topic": "Video Reconstruction",
+    "venue": "AAAI",
+    "conference": "AAAI Conference on Artificial Intelligence",
+    "year": 2026,
+    "authors": "Xuan-Hao Liu, Yan-Kai Liu, <strong>Tian-Yi Zhou</strong>, Bao-Liang Lu, Wei-Long Zheng",
+    "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/38814",
+    "code": "https://github.com/XuanhaoLiu/MindCross",
+    "figure": "images/mindcross-results.webp",
+    "source": "https://arxiv.org/html/2511.14196v1#Sx4.F4",
+    "alt": "Video frames reconstructed from EEG for three subjects compared with the original bird and beach scenes.",
+    "bibtex": "@inproceedings{liu2026mindcross,\n  title = {{MindCross}: Fast New Subject Adaptation with Limited Data for Cross-subject Video Reconstruction from Brain Signals},\n  author = {Liu, Xuan-Hao and Liu, Yan-Kai and Zhou, Tian-Yi and Lu, Bao-Liang and Zheng, Wei-Long},\n  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  volume = {40},\n  number = {21},\n  pages = {17589--17597},\n  year = {2026},\n  doi = {10.1609/aaai.v40i21.38814}\n}"
+  },
+  {
+    "name": "PAIR",
+    "title": "Replaying the Movie in Your Mind: Decoding Dynamic Visual Perception and Recall from EEG",
+    "signal": "EEG",
+    "topic": "Perception & Recall",
+    "venue": "ICONIP",
+    "conference": "International Conference on Neural Information Processing",
+    "year": 2026,
+    "authors": "Zikai Fang*, <strong>Tian-Yi Zhou</strong>*, Xuan-Hao Liu, Yixi Li, Xiaoyu Xing, Yutong Pei, Bao-Liang Lu, Wei-Long Zheng",
+    "paper": "https://arxiv.org/pdf/2610.13120v1",
+    "code": "https://github.com/freesky3/PAIR",
+    "figure": "images/pair-paradigm.svg",
+    "source": "https://arxiv.org/html/2610.13120v1#S4.F3",
+    "alt": "The PAIR experiment in which participants prepare, watch a video clip and then recall it while EEG is recorded.",
+    "bibtex": "@misc{fang2026replaying,\n  title = {Replaying the Movie in Your Mind: Decoding Dynamic Visual Perception and Recall from {EEG}},\n  author = {Fang, Zikai and Zhou, Tian-Yi and Liu, Xuan-Hao and Li, Yixi and Xing, Xiaoyu and Pei, Yutong and Lu, Bao-Liang and Zheng, Wei-Long},\n  year = {2026},\n  eprint = {2610.13120},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2610.13120}\n}"
+  }
+]

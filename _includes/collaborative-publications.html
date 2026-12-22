@@ -1,0 +1,72 @@
+<div class="collab-grid">
+{% for paper in site.data.collaborations %}
+  <article class="collab-card">
+    <div class="collab-media">
+      <span class="collab-signal">{{ paper.signal | escape }}</span>
+      <span class="collab-topic">{{ paper.topic | escape }}</span>
+      <button type="button" class="collab-figure" aria-label="Enlarge {{ paper.name }} figure" aria-haspopup="dialog">
+        <span class="collab-strip"><b>{{ paper.venue }} {{ paper.year }}</b><span aria-hidden="true">{{ forloop.index }}</span></span>
+        <img src="{{ paper.figure }}" loading="lazy" alt="{{ paper.alt | escape }}" />
+      </button>
+    </div>
+    <div class="collab-info">
+      <h3><a href="{{ paper.paper }}">{{ paper.title | escape }}</a></h3>
+      <p class="collab-venue">{{ paper.conference }} <em>({{ paper.venue }})</em>,&nbsp;{{ paper.year }}</p>
+      <p class="collab-authors">{{ paper.authors }}</p>
+      <div class="collab-links">
+        <a href="{{ paper.paper }}">Paper <span aria-hidden="true">↗</span></a>
+        <a href="{{ paper.code }}">Code <span aria-hidden="true">↗</span></a>
+        <button type="button" aria-haspopup="dialog">BibTeX</button>
+      </div>
+    </div>
+    <template class="collab-ref"><pre>{{ paper.bibtex | escape }}</pre></template>
+    <template class="collab-large">
+      <img src="{{ paper.figure }}" alt="{{ paper.alt | escape }}" />
+      <a href="{{ paper.source }}">View figure in paper ↗</a>
+    </template>
+  </article>
+{% endfor %}
+  <dialog id="collab-viewer" aria-labelledby="collab-caption">
+    <div class="collab-bar">
+      <strong id="collab-caption"></strong>
+      <button type="button" class="collab-close" aria-label="Close" autofocus>×</button>
+    </div>
+    <div class="collab-content"></div>
+    <button type="button" class="collab-copy" aria-live="polite">Copy BibTeX</button>
+  </dialog>
+  <script>
+    (() => {
+      const viewer = document.getElementById('collab-viewer');
+      const content = viewer.querySelector('.collab-content');
+      const copy = viewer.querySelector('.collab-copy');
+      viewer.parentElement.querySelectorAll('.collab-card').forEach(card => {
+        function show(citation) {
+          const template = card.querySelector(citation ? '.collab-ref' : '.collab-large');
+          content.replaceChildren(template.content.cloneNode(true));
+          viewer.querySelector('#collab-caption').textContent =
+            (citation ? 'BibTeX · ' : '') + card.querySelector('h3').textContent;
+          copy.hidden = !citation;
+          copy.textContent = 'Copy BibTeX';
+          viewer.classList.toggle('show-figure', !citation);
+          viewer.showModal();
+        }
+        card.querySelector('.collab-figure').addEventListener('click', () => show(false));
+        card.querySelector('.collab-links button').addEventListener('click', () => show(true));
+      });
+      viewer.querySelector('.collab-close').addEventListener('click', () => viewer.close());
+      viewer.addEventListener('click', event => {
+        if (event.target === viewer) viewer.close();
+      });
+      copy.addEventListener('click', async () => {
+        const citation = content.querySelector('pre');
+        try {
+          await navigator.clipboard.writeText(citation.textContent);
+          copy.textContent = 'Copied';
+        } catch {
+          window.getSelection().selectAllChildren(citation);
+          copy.textContent = 'Selected · copy manually';
+        }
+      });
+    })();
+  </script>
+</div>
