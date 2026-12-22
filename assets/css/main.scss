@@ -159,6 +159,38 @@ h1:before, .anchor:before {
     }
 }
 
+/* Body copy and shared publication typography */
+.page__content > p,
+.page__content > ul,
+.sidebar .author__bio,
+.sidebar .author__urls > li > div {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+.paper-box .badge {
+    font: bold 12px/1.25 Georgia, 'Times New Roman', serif;
+}
+.collab-card h3,
+.paper-box .paper-box-text p:first-child {
+    font: bold 16px/1.23 Georgia, 'Times New Roman', serif;
+    letter-spacing: -.012em;
+    text-wrap: balance;
+}
+.paper-box .paper-box-text p:nth-child(2) {
+    margin-top: 8px;
+    font: 14px/1.43 Georgia, 'Times New Roman', serif;
+    text-wrap: pretty;
+}
+.paper-box .paper-box-text strong { white-space: nowrap; }
+.paper-box .paper-box-text p:nth-child(3) {
+    margin-top: 8px;
+    font: 600 13px/1.4 'Segoe UI', Arial, sans-serif;
+}
+@media (min-width: 768px) and (max-width: 1279px), (max-width: 660px) {
+    .collab-card h3,
+    .paper-box .paper-box-text p:first-child { font-size: 15px; }
+    .paper-box .badge { font-size: 11px; }
+}
+
 /* EntiNeuro project video */
 html:has(#entineuro-player[open]) { overflow: hidden; }
 #entineuro-player:not([open]) { display: none; }

@@ -78,12 +78,7 @@
   box-shadow: none;
 }
 .collab-info { display: flex; flex-direction: column; min-width: 0; }
-.collab-card h3 {
-  margin: 0 0 9px;
-  font: bold 17px/1.23 Georgia, 'Times New Roman', serif;
-  letter-spacing: -.012em;
-  text-wrap: balance;
-}
+.collab-card h3 { margin: 0 0 9px; }
 .collab-card h3 a, .collab-card h3 a:visited { color: #192127; text-decoration: none; }
 .collab-card h3 a:hover { color: #1c547d; text-decoration: underline; }
 .collab-card .collab-venue, .collab-card .collab-authors {
@@ -176,7 +171,6 @@ html:has(#collab-viewer[open]) { overflow: hidden; }
   .collab-grid { gap: 12px; }
   .collab-card { grid-template-columns: 32% minmax(0, 1fr); gap: 12px; padding: 12px; }
   .collab-topic { font-size: 11px; }
-  .collab-card h3 { font-size: 16px; }
   .collab-strip b { font-size: 11px; padding: 5px; }
   .collab-strip span { display: none; }
   .collab-links { gap: 4px 12px; }
